@@ -1,5 +1,5 @@
 export interface Product{
-    id: number;
+    id: string;
     title: string;
     price: number;
     description: string;
@@ -8,6 +8,6 @@ export interface Product{
 }
 
 export interface ProductCardProps{
-    productId: number;
+    productId: string;
     imageProduct: string
 }
