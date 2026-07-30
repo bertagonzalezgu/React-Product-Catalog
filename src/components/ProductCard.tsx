@@ -1,21 +1,11 @@
-import type { Product } from '../types/product.types'
+import type { ProductCardProps } from '../types/product.types'
+import { Link } from 'react-router'
 
-interface ProductCardProps{
-    product: Product
-}
-
-export default function ProductCard({product}: ProductCardProps){
+export default function ProductCard({productId, imageProduct}: ProductCardProps){
 
     return (
-        <section>
-            <div>
-                <img src={product.image} alt="" />
-            </div>
-            <div>
-                <h2>{product.title}</h2>
-                <p>{product.description}</p>
-                <span>{product.price}</span>
-            </div>
-        </section>
+        <Link to={`/${productId}`} >
+                <img src={imageProduct} alt="" />  
+        </Link>        
     )
 }
