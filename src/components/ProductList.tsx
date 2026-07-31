@@ -1,5 +1,7 @@
 import ProductCard from "./ProductCard";
 import DataProducts from '../data/products.json'
+import { Product } from "../types/product.types";
+import { useState, useEffect } from "react";
 
 export default function ProductList(){
 
@@ -8,6 +10,13 @@ export default function ProductList(){
             <ProductCard productId={product.id} imageProduct={product.image}/>
         </li>
     )
+
+    const [products, setProducts] = useState<Product[]>(() => {
+    const stored = localStorage.getItem("products")
+    return stored ? JSON.parse(stored) : []
+    });
+
+    useEffect(() => {localStorage.setItem("products", JSON.stringify(products))}, [products]);
 
     return (
         <section className="max-w-6xl mx-auto px-4 py-8">
