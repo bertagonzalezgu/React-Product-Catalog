@@ -1,16 +1,43 @@
-# React + Vite
+# Product Catalog App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web de catálogo de productos construida con React, TypeScript y Vite que permite explorar listados y ver detalles de productos.
 
-Currently, two official plugins are available:
+## Requisitos previos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Node.js** (versión 18 o superior recomendada)
+* **npm** (incluido con Node.js)
 
-## React Compiler
+## Instrucciones de instalación
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clona el repositorio y ejecuta el siguiente comando en la terminal para instalar todas las dependencias necesarias:
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Instrucciones para ejecutar la aplicación
+
+Para iniciar el servidor de desarrollo en entorno local, ejecuta:
+
+```bash
+npm run dev
+```
+
+Una vez ejecutado, abre tu navegador en la URL que se muestra en la terminal (`http://localhost:5173/`).
+
+## Instrucciones para ejecutar los tests
+
+Para ejecutar la suite de pruebas unitarias con Vitest, utiliza el siguiente comando:
+
+```bash
+npm test
+```
+
+## Tecnologías utilizadas
+
+* **React (19+)**
+* **TypeScript**
+* **React Router**
+* **Tailwind CSS**
+* **Vite**
+* **Vitest & React Testing Library**
